@@ -35,7 +35,7 @@ module.exports = {
     proxy: {
       // detail: https://cli.vuejs.org/config/#devserver-proxy
       [process.env.VUE_APP_BASE_API]: {
-        target: `https://www.jcjm888.com`,
+        target: `https://www.jczm666.com`,
         changeOrigin: true,
       }
     },
